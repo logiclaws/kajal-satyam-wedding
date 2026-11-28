@@ -634,7 +634,7 @@ body {
 .opening .doorway, .opening .arch { display:none !important; }
 
 
-.direction-arrow{display:inline-grid;place-items:center;width:16px;height:16px;margin-left:5px;border:1px solid currentColor;border-radius:50%;font:600 12px/1 Arial,sans-serif;vertical-align:middle;color:inherit}
+.direction-arrow{display:inline-block;width:17px;height:17px;margin-left:7px;vertical-align:-3px;color:#3b2118;flex:none}.direction-arrow svg{display:block;width:100%;height:100%;overflow:visible}.direction-arrow svg path{stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
 
 </style><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet"></head><body>
 <section class="opening" id="opening">
@@ -653,9 +653,9 @@ body {
 <article class="event"><div class="event-time"><strong>8:00 PM</strong><span>09 DEC 2026</span></div><div class="event-detail"><h3>Ring Ceremony</h3><p>Celebration Plaza</p></div></article>
 <article class="event"><div class="event-time"><strong>8:00 PM</strong><span>10 DEC 2026</span></div><div class="event-detail"><h3>Sangeet &amp; Mehendi</h3><p>At Our Residence</p></div></article>
 <article class="event"><div class="event-time"><strong>12:00 PM</strong><span>11 DEC 2026</span></div><div class="event-detail"><h3>Haldi</h3><p>At Our Residence</p></div></article>
-<article class="event"><div class="event-time"><strong>8:00 PM</strong><span>11 DEC 2026</span></div><div class="event-detail"><h3>Wedding</h3><p>Marvel Resort, Phagwara</p></div></article>
+<article class="event"><div class="event-time"><strong>8:30 PM</strong><span>11 DEC 2026</span></div><div class="event-detail"><h3>Wedding</h3><p>Marvel Resort, Phagwara</p></div></article>
 </div></section>
-<section class="section reveal"><div class="eyebrow">CELEBRATE WITH US</div><h2>Find Your Way</h2><div class="venue-grid"><div class="venue-card"><div style="font-size:25px;color:#e8c77e">♕</div><div class="eyebrow" style="color:#e8c77e">RING CEREMONY</div><h3>Celebration Plaza</h3><p>9 December 2026 · 8:00 PM</p><a class="btn" href="https://maps.app.goo.gl/YiE7V4bJMQNCCGUXA" target="_blank" rel="noopener">GET DIRECTIONS <span class="direction-arrow" aria-hidden="true">↗</span></a></div><div class="venue-card"><div style="font-size:25px;color:#e8c77e">❧</div><div class="eyebrow" style="color:#e8c77e">WEDDING VENUE</div><h3>Marvel Resort</h3><p>11 December 2026 · 8:00 PM<br>Phagwara</p><a class="btn" href="https://maps.app.goo.gl/Rf6YJvxvhePvRKrU6" target="_blank" rel="noopener">GET DIRECTIONS <span class="direction-arrow" aria-hidden="true">↗</span></a></div></div><p class="sub">All other celebrations will take place at our residence.</p></section>
+<section class="section reveal"><div class="eyebrow">CELEBRATE WITH US</div><h2>Find Your Way</h2><div class="venue-grid"><div class="venue-card"><div style="font-size:25px;color:#e8c77e">♕</div><div class="eyebrow" style="color:#e8c77e">RING CEREMONY</div><h3>Celebration Plaza</h3><p>9 December 2026 · 8:00 PM</p><a class="btn" href="https://maps.app.goo.gl/YiE7V4bJMQNCCGUXA" target="_blank" rel="noopener">GET DIRECTIONS <span class="direction-arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M4 16 16 4M7 4h9v9"/></svg></span></a></div><div class="venue-card"><div style="font-size:25px;color:#e8c77e">❧</div><div class="eyebrow" style="color:#e8c77e">WEDDING VENUE</div><h3>Marvel Resort</h3><p>11 December 2026 · 8:30 PM<br>Phagwara</p><a class="btn" href="https://maps.app.goo.gl/Rf6YJvxvhePvRKrU6" target="_blank" rel="noopener">GET DIRECTIONS <span class="direction-arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M4 16 16 4M7 4h9v9"/></svg></span></a></div></div><p class="sub">All other celebrations will take place at our residence.</p></section>
 
 <section class="section reveal rsvp-section" id="rsvp">
   <div class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</div>
@@ -695,7 +695,7 @@ document.getElementById('enter').addEventListener('click',async()=>{
 });
 
 music.addEventListener('click',()=>{if(audio.paused){audio.play().then(()=>music.textContent='♫').catch(()=>{});}else{audio.pause();music.textContent='♪'}});
-const target=new Date('2026-12-11T20:00:00+05:30').getTime();function tick(){let d=target-Date.now();if(d<=0){document.getElementById('timer').innerHTML='The celebration has begun! ✨';return}let v=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(v[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
+const target=new Date('2026-12-11T20:30:00+05:30').getTime();function tick(){let d=target-Date.now();if(d<=0){document.getElementById('timer').innerHTML='The celebration has begun! ✨';return}let v=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(v[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
 const canvas=document.getElementById('scratch'),ctx=canvas.getContext('2d');let down=false,revealed=false;
 let g=ctx.createLinearGradient(0,0,680,310);g.addColorStop(0,'#8c632f');g.addColorStop(.48,'#ead092');g.addColorStop(1,'#a47a3b');ctx.fillStyle=g;ctx.fillRect(0,0,680,310);ctx.strokeStyle='#fff0c7';ctx.lineWidth=4;ctx.strokeRect(12,12,656,286);ctx.fillStyle='#fff0c7';ctx.textAlign='center';ctx.font='26px Georgia';ctx.fillText('✧  SCRATCH TO REVEAL  ✧',340,145);ctx.font='18px Georgia';ctx.fillText('Kajal & Satyam',340,184);
 function coords(e){let r=canvas.getBoundingClientRect();return{x:(e.clientX-r.left)*canvas.width/r.width,y:(e.clientY-r.top)*canvas.height/r.height}}
