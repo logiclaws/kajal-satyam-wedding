@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en"><head>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#571c2b"><title>Kajal & Satyam | Wedding Invitation</title>
+<style>
+:root{--gold:#bd9650;--gold2:#e8cf91;--cream:#fffaf0;--maroon:#571c2b;--ink:#493329}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}button,a{font:inherit}.opening{height:100svh;min-height:620px;position:relative;display:grid;place-items:center;overflow:hidden;color:#fff4dc;background:radial-gradient(ellipse at 50% 35%,#f3d49b,#9a603c 48%,#281b1a)}.opening:before{content:"";position:absolute;inset:5% 7% 0;border:9px double #d8b66f;border-bottom:0;border-radius:48% 48% 0 0/26% 26% 0 0;box-shadow:inset 0 0 0 5px #5d3327,0 0 30px #e9c67c55}.arch{position:absolute;inset:15% 15% 0;border:4px solid #e6c77e;border-bottom:0;border-radius:48% 48% 0 0/27% 27% 0 0}.doorway{position:absolute;inset:27% 17% 0;display:flex;perspective:1000px;overflow:hidden;border:5px solid #c69b51;border-bottom:0}.door{width:50%;height:100%;position:relative;border:5px ridge #cda65c;background:repeating-linear-gradient(90deg,#492219 0 12px,#673322 13px 18px,#3d1c17 20px 24px);transition:transform 3s cubic-bezier(.7,0,.2,1);z-index:2}.door:before{content:"✥";position:absolute;inset:15% 12%;border:3px double #d9b76e;color:#e8ce8e;font-size:clamp(45px,12vw,90px);display:grid;place-items:center;text-shadow:0 0 15px #edcf8d}.door:after{content:"❧  ❀  ❧";position:absolute;inset:8% 7%;border:1px solid #bd9553;color:#d8b66f;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-size:21px;letter-spacing:15px}.opening.opened .left{transform:rotateY(-105deg);transform-origin:left}.opening.opened .right{transform:rotateY(105deg);transform-origin:right}.open-copy{position:absolute;z-index:5;bottom:10%;width:100%;text-align:center;padding:0 16px;text-shadow:0 2px 12px #160d09}.eyebrow{font:10px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}.open-copy .eyebrow{color:#f6dfaa}.open-names{font-size:clamp(34px,8vw,54px);margin:14px}.btn{display:inline-block;background:linear-gradient(135deg,#8c6330,#e5c77e,#a77b3d);color:#351b17;border:1px solid #f1d99d;padding:13px 24px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer;text-decoration:none}.enter{border-radius:40px;box-shadow:0 0 12px #ffda8a,0 0 30px #dcae58;animation:pulse 2s infinite}@keyframes pulse{50%{box-shadow:0 0 25px #ffda8a,0 0 48px #dcae58}}.opening.hide{animation:fadeout 1.3s forwards;pointer-events:none}@keyframes fadeout{to{opacity:0;visibility:hidden}}.site{display:none}.site.show{display:block;animation:fadein 1.4s}@keyframes fadein{from{opacity:0}to{opacity:1}}.music{position:fixed;right:15px;top:15px;z-index:30;border:1px solid #d9b96f;background:#5a1d2b;color:#fff2cf;border-radius:50%;width:44px;height:44px;font:18px Arial;cursor:pointer;display:none}.music.on{display:block}.hero{min-height:510px;padding:80px 18px;background:radial-gradient(ellipse at center,#fffdf7,#f7edda);position:relative;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}.hero:before,.hero:after{content:"❧  ✿  ❧  ✿  ❧";position:absolute;left:0;right:0;color:#c8a45f;letter-spacing:5px;font-size:20px}.hero:before{top:20px}.hero:after{bottom:20px}.names{font-size:clamp(44px,11vw,75px);line-height:1.15;background:linear-gradient(100deg,#9e793c 20%,#f4dc9c 45%,#a47b3c 65%);background-size:200%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:shine 5s linear infinite}@keyframes shine{to{background-position:200%}}.ornament{color:var(--gold);letter-spacing:8px;margin:12px}.sub{font:12px/1.8 Arial,sans-serif;color:#846e5c;letter-spacing:1px}.section{padding:68px 20px;position:relative;text-align:center}.section h2{font-size:clamp(29px,7vw,43px);font-weight:400;color:var(--maroon);margin:10px 0 14px}.goldline{height:1px;width:75px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:17px auto}.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}.scratch-area{background:#f8f0df}.scratch-wrap{max-width:340px;height:155px;margin:24px auto 0;position:relative;touch-action:none;border:2px solid #c8a35f}.scratch-under{position:absolute;inset:0;display:grid;place-items:center;background:#fff8e8;color:#702b32;font-size:25px}.scratch-under small{display:block;font:10px Arial;letter-spacing:2px}.scratch-wrap canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;z-index:2}.flower-layer{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}.petal{position:absolute;top:-35px;animation:petalfall var(--dur) linear forwards;left:var(--x);font-size:var(--size);filter:drop-shadow(0 2px 3px #6b3d3340)}@keyframes petalfall{to{transform:translate3d(var(--drift),110vh,0) rotate(var(--spin));opacity:.15}}.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:440px;margin:28px auto}.timebox{background:#5b1d2c;color:#fff4dc;padding:17px 4px;border:1px solid #c9a35e}.timebox strong{font-size:27px;font-weight:400;display:block}.timebox span{font:9px Arial;letter-spacing:1px;color:#e6cc91}
+.timeline{max-width:560px;margin:34px auto 0;position:relative;text-align:left;padding:0 0 0 27px}.timeline:before{content:"";position:absolute;left:10px;top:10px;bottom:12px;width:1px;background:linear-gradient(#f0d99e,#a77c3c,#f0d99e)}.event{position:relative;margin:0 0 18px;padding:20px 18px;background:#fffdf7;border:1px solid #e5d2a8;box-shadow:0 8px 24px #6e4b2510}.event:before{content:"✧";position:absolute;left:-25px;top:22px;color:#a77c3c;background:#f8f0df;border-radius:50%;font-size:17px}.event h3{font-size:19px;font-weight:400;color:#672c34;margin:0 0 8px}.event .date{font:11px Arial;letter-spacing:1px;color:#9b783f;text-transform:uppercase}.event p{font:12px/1.7 Arial;color:#866d5b;margin:5px 0 0}.venue-grid{display:grid;gap:15px;max-width:550px;margin:25px auto}.venue-card{background:#5a1d2b;color:#fff4dc;padding:25px 16px;border:1px solid #caa765}.venue-card h3{font-size:23px;font-weight:400;margin:9px}.venue-card p{font:12px Arial;color:#eadbbd}.venue-card .btn{margin-top:13px}.rsvp{max-width:440px;margin:25px auto;text-align:left}.rsvp label{font:11px Arial;letter-spacing:1px;color:#7a604c;display:block;margin:13px 0 6px}.rsvp input,.rsvp select{width:100%;padding:13px;background:#fffdf7;border:1px solid #ddcba7;color:#493329;font:14px Arial}.rsvp button{width:100%;margin-top:18px}.success{display:none;text-align:center;background:#f7edda;border:1px solid #c8a45f;padding:15px;margin-top:15px;color:#672c34;font:13px Arial}.footer{background:#501b29;color:#f2dfb9;padding:35px 15px;text-align:center}@media(min-width:650px){.section{padding:85px 30px}.opening{min-height:760px}}@media(max-width:360px){.timer{gap:4px}.timebox strong{font-size:22px}}
+
+/* Royal typography refinement */
+#ks-wedding { font-family:'Cormorant Garamond',Georgia,serif; }
+#ks-wedding .eyebrow,
+#ks-wedding .opening-copy .tiny,
+#ks-wedding .btn,
+#ks-wedding .sub,
+#ks-wedding .timebox span,
+#ks-wedding .rsvp label {
+  font-family:'Cinzel',Georgia,serif;
+}
+#ks-wedding .section h2 {
+  font-family:'Playfair Display','Cormorant Garamond',serif;
+  font-weight:500;
+  letter-spacing:.025em;
+  text-shadow:0 1px 0 #fff,0 3px 14px #b48a4b22;
+}
+#ks-wedding .names {
+  font-family:'Great Vibes','Cormorant Garamond',cursive;
+  font-weight:400;
+  letter-spacing:.015em;
+  font-size:clamp(58px,14vw,96px);
+  line-height:1.08;
+}
+#ks-wedding .opening-copy > div:nth-child(2) {
+  font-family:'Great Vibes','Cormorant Garamond',cursive;
+  font-size:clamp(42px,10vw,66px)!important;
+  font-weight:400;
+  letter-spacing:.02em;
+  color:#f4d99e;
+}
+#ks-wedding .event h3,
+#ks-wedding .venue-card h3 {
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:500;
+  letter-spacing:.01em;
+}
+#ks-wedding .hero .eyebrow,
+#ks-wedding .section .eyebrow {
+  letter-spacing:.22em;
+  font-size:10px;
+}
+#ks-wedding .opening-copy .tiny {
+  letter-spacing:.24em;
+  font-size:10px;
+}
+#ks-wedding .scratch-under {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-weight:600;
+}
+#ks-wedding .scratch-under > div > div:nth-child(2) {
+  font-family:'Playfair Display',serif;
+  font-size:29px;
+  letter-spacing:.05em;
+}
+#ks-wedding .footer > div:nth-child(2) {
+  font-family:'Great Vibes','Cormorant Garamond',cursive;
+  font-size:42px!important;
+}
+#ks-wedding .rsvp input,
+#ks-wedding .rsvp select {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-size:17px;
+}
+@media(max-width:380px) {
+  #ks-wedding .names {font-size:58px;}
+}
+
+
+/* Unified royal typography: Cinzel + Playfair Display */
+#ks-wedding, #ks-wedding * {
+  font-family:'Playfair Display',Georgia,serif !important;
+}
+#ks-wedding .eyebrow,
+#ks-wedding .opening-copy .tiny,
+#ks-wedding .btn,
+#ks-wedding .sub,
+#ks-wedding .timebox span {
+  font-family:'Cinzel',Georgia,serif !important;
+}
+#ks-wedding .names,
+#ks-wedding .opening-copy > div:nth-child(2),
+#ks-wedding .footer > div:nth-child(2) {
+  font-family:'Playfair Display',Georgia,serif !important;
+  font-style:italic;
+  font-weight:500;
+  letter-spacing:.025em;
+}
+#ks-wedding .section h2,
+#ks-wedding .event h3,
+#ks-wedding .venue-card h3,
+#ks-wedding .scratch-under {
+  font-family:'Playfair Display',Georgia,serif !important;
+}
+
+
+/* Elegant typography inspired by the supplied invitation reference */
+#wedding-content { font-family:'Playfair Display', Georgia, serif; }
+#wedding-content .names,
+#wedding-content .footer > div:nth-child(2) {
+  font-family:'Great Vibes', cursive !important;
+  font-style:normal;
+  font-weight:400;
+  letter-spacing:.01em;
+}
+#wedding-content .section h2,
+#wedding-content .event-detail h3,
+#wedding-content .venue-card h3 {
+  font-family:'Playfair Display', Georgia, serif !important;
+  font-style:italic;
+  font-weight:500;
+}
+#wedding-content .eyebrow,
+#wedding-content .sub,
+#wedding-content .btn,
+#wedding-content .timebox span,
+#wedding-content .event-time span {
+  font-family:'Cinzel', Georgia, serif !important;
+}
+/* Preserve the original royal colours and composition; gently soften the box edges. */
+#wedding-content .scratch-wrap { border-radius:9px; overflow:hidden; }
+#wedding-content .timebox { border-radius:7px; }
+#wedding-content .venue-card { border-radius:10px; }
+#wedding-content .btn { border-radius:5px; }
+
+/* New editorial event timeline: highlighted date/time on the left, celebration on the right. */
+#wedding-content .refined-timeline {
+  max-width:570px;
+  margin:34px auto 0;
+  padding:0;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+  text-align:left;
+}
+#wedding-content .refined-timeline:before {
+  content:"";
+  position:absolute;
+  left:42%;
+  top:17px;
+  bottom:17px;
+  width:1px;
+  background:linear-gradient(to bottom, transparent, #bd9650 8%, #d8c69f 50%, #bd9650 92%, transparent);
+}
+#wedding-content .refined-timeline .event {
+  display:grid;
+  grid-template-columns:42% 58%;
+  align-items:center;
+  position:relative;
+  margin:0;
+  padding:17px 15px 17px 5px;
+  background:rgba(255,253,247,.92);
+  border:1px solid #e5d2a8;
+  border-radius:11px;
+  box-shadow:0 7px 20px #6e4b2510;
+  min-height:84px;
+}
+#wedding-content .refined-timeline .event:before {
+  content:"";
+  position:absolute;
+  left:42%;
+  top:50%;
+  transform:translate(-50%,-50%) rotate(45deg);
+  width:9px;
+  height:9px;
+  border:1px solid #f8f0df;
+  background:#a77c3c;
+  box-shadow:0 0 0 3px #fffdf7;
+  z-index:2;
+}
+#wedding-content .event-time {
+  text-align:right;
+  padding:0 19px 0 3px;
+}
+#wedding-content .event-time strong {
+  display:block;
+  color:#31594e;
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(17px,4vw,23px);
+  line-height:1.2;
+  font-weight:600;
+  white-space:nowrap;
+}
+#wedding-content .event-time span {
+  display:inline-block;
+  margin-top:6px;
+  padding:4px 6px;
+  color:#8e5960;
+  background:#f7eee8;
+  border:1px solid #ead8cc;
+  border-radius:4px;
+  font-size:8px;
+  letter-spacing:.12em;
+  white-space:nowrap;
+}
+#wedding-content .event-detail {
+  padding:0 4px 0 20px;
+}
+#wedding-content .event-detail h3 {
+  color:#672c34;
+  font-size:clamp(18px,4.4vw,24px);
+  line-height:1.2;
+  margin:0 0 5px;
+}
+#wedding-content .event-detail p {
+  font:12px/1.55 'Playfair Display',Georgia,serif;
+  color:#866d5b;
+  margin:0;
+}
+@media(max-width:390px) {
+  #wedding-content .refined-timeline .event { padding:14px 9px 14px 2px; }
+  #wedding-content .event-time { padding-right:15px; }
+  #wedding-content .event-detail { padding-left:16px; }
+  #wedding-content .event-time strong { font-size:16px; }
+  #wedding-content .event-time span { font-size:7px; letter-spacing:.08em; }
+  #wedding-content .event-detail h3 { font-size:17px; }
+}
+
+
+/* Final refinement: clearer date plaques and a discreet luxury scrollbar */
+#wedding-content .event-time span {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  margin-top:8px;
+  padding:6px 9px;
+  min-width:92px;
+  color:#fffaf0;
+  background:linear-gradient(135deg,#7f3039 0%,#a84b50 52%,#7a2b35 100%);
+  border:1px solid #d4b875;
+  border-radius:6px;
+  box-shadow:0 3px 9px rgba(91,43,35,.16), inset 0 1px 0 rgba(255,255,255,.18);
+  font-family:'Cinzel',Georgia,serif !important;
+  font-size:9px;
+  font-weight:700;
+  letter-spacing:.13em;
+  text-shadow:0 1px 1px rgba(0,0,0,.16);
+}
+#wedding-content .event-time strong {
+  font-size:clamp(19px,4.4vw,25px);
+  letter-spacing:.005em;
+  text-shadow:0 1px 0 rgba(255,255,255,.65);
+}
+#wedding-content .refined-timeline .event {
+  border-color:#dfc99d;
+  background:linear-gradient(135deg,rgba(255,255,255,.98),rgba(250,246,237,.96));
+  box-shadow:0 8px 22px rgba(75,49,27,.075), inset 0 1px 0 rgba(255,255,255,.9);
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+#wedding-content .refined-timeline .event:hover {
+  transform:translateY(-2px);
+  border-color:#c6a76b;
+  box-shadow:0 12px 26px rgba(75,49,27,.11);
+}
+#wedding-content .event-detail h3 { letter-spacing:.005em; }
+#wedding-content .section { scroll-margin-top:18px; }
+#wedding-content .goldline {
+  height:1px;
+  opacity:.85;
+}
+#wedding-content .venue-card,
+#wedding-content .timebox,
+#wedding-content .scratch-wrap {
+  box-shadow:0 9px 24px rgba(75,49,27,.075), inset 0 1px 0 rgba(255,255,255,.45);
+}
+@media(max-width:390px) {
+  #wedding-content .event-time span {
+    min-width:82px;
+    padding:6px 6px;
+    font-size:8px;
+    letter-spacing:.09em;
+  }
+}
+/* Native scrollbar remains functional, but uses a slim ivory-and-gold treatment. */
+html {
+  scrollbar-width:thin;
+  scrollbar-color:#b99a62 #f5f0e6;
+  scroll-behavior:smooth;
+}
+body {
+  scrollbar-width:thin;
+  scrollbar-color:#b99a62 #f5f0e6;
+}
+::-webkit-scrollbar { width:8px; height:8px; }
+::-webkit-scrollbar-track {
+  background:#f5f0e6;
+  border-left:1px solid #e7dcc8;
+}
+::-webkit-scrollbar-thumb {
+  background:linear-gradient(180deg,#d1b77f,#9f7d45);
+  border:2px solid #f5f0e6;
+  border-radius:20px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background:linear-gradient(180deg,#b99a62,#805f32);
+}
+
+
+/* RSVP contact panel — coordinated with the existing royal invitation */
+#wedding-content .rsvp-section { padding-top:58px; padding-bottom:64px; }
+#wedding-content .rsvp-card {
+  max-width:440px;
+  margin:26px auto 0;
+  padding:30px 22px 28px;
+  text-align:center;
+  border:1px solid #d8c18e;
+  border-radius:12px;
+  background:linear-gradient(145deg,#fffdf8 0%,#f8f1e5 100%);
+  box-shadow:0 12px 28px rgba(75,49,27,.08), inset 0 1px 0 rgba(255,255,255,.95);
+  position:relative;
+}
+#wedding-content .rsvp-card:before {
+  content:"";
+  position:absolute;
+  inset:6px;
+  border:1px solid rgba(185,154,98,.28);
+  border-radius:8px;
+  pointer-events:none;
+}
+#wedding-content .rsvp-flourish {
+  color:#b08c4e;
+  font-size:20px;
+  letter-spacing:5px;
+  margin-bottom:10px;
+}
+#wedding-content .rsvp-card h3 {
+  color:#31594e;
+  font:italic 500 27px/1.25 'Playfair Display',Georgia,serif;
+  margin:0 0 10px;
+}
+#wedding-content .rsvp-note {
+  color:#8b7968;
+  font:12px/1.6 'Playfair Display',Georgia,serif;
+  margin:0 0 17px;
+}
+#wedding-content .rsvp-contacts {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+#wedding-content .rsvp-contacts a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-width:205px;
+  padding:9px 15px;
+  color:#74343d;
+  background:#fffaf1;
+  border:1px solid #e2d2b3;
+  border-radius:7px;
+  text-decoration:none;
+  font:600 15px/1.3 'Cinzel',Georgia,serif;
+  letter-spacing:.035em;
+  box-shadow:0 3px 9px rgba(75,49,27,.045);
+}
+#wedding-content .rsvp-contacts a span {
+  color:#b08c4e;
+  font-size:10px;
+  letter-spacing:.12em;
+}
+#wedding-content .rsvp-contacts a:hover {
+  border-color:#bd9b5c;
+  background:#fffdf8;
+}
+
+
+/* Grand palace entrance refinement with a bespoke KS monogram */
+.opening {
+  background:
+    radial-gradient(ellipse at 50% 34%,rgba(246,222,174,.96) 0%,rgba(173,116,68,.9) 36%,rgba(65,34,29,.98) 76%),
+    #3c211e;
+  isolation:isolate;
+}
+.opening:after {
+  content:"";
+  position:absolute;
+  inset:2.5% 3.5%;
+  border:1px solid rgba(238,207,137,.42);
+  border-radius:48% 48% 3px 3px/24% 24% 3px 3px;
+  pointer-events:none;
+  z-index:0;
+}
+.opening:before {
+  inset:4.5% 6% 0;
+  border:7px double #d8b66f;
+  border-bottom:0;
+  border-radius:48% 48% 0 0/26% 26% 0 0;
+  box-shadow:inset 0 0 0 4px rgba(79,43,32,.72),0 0 45px rgba(240,203,125,.22);
+}
+.arch {
+  inset:12% 12% 0;
+  border:3px solid rgba(239,211,151,.92);
+  border-bottom:0;
+  border-radius:48% 48% 0 0/27% 27% 0 0;
+  box-shadow:0 0 0 7px rgba(101,61,39,.25),inset 0 0 28px rgba(255,230,174,.12);
+}
+.doorway {
+  inset:23% 14% 0;
+  border:5px solid #d8b66f;
+  border-bottom:0;
+  box-shadow:0 0 0 5px rgba(70,37,28,.6),0 0 35px rgba(238,200,119,.26);
+  background:linear-gradient(180deg,#b9854b,#4d2922);
+}
+.door {
+  background:
+    linear-gradient(90deg,rgba(20,9,7,.5),transparent 18%,rgba(255,215,143,.08) 50%,transparent 82%,rgba(20,9,7,.45)),
+    repeating-linear-gradient(90deg,#3d1c17 0 10px,#633322 11px 17px,#492319 18px 24px);
+  border:6px ridge #cda65c;
+  box-shadow:inset 0 0 0 3px rgba(237,207,141,.18),inset 0 0 35px rgba(0,0,0,.32);
+}
+.door:before {
+  inset:12% 10%;
+  border:2px solid #d9b76e;
+  outline:1px solid rgba(217,183,110,.45);
+  outline-offset:6px;
+  color:#f1d99d;
+  font-size:clamp(54px,13vw,100px);
+  text-shadow:0 0 18px rgba(241,217,157,.55);
+}
+.door:after {
+  inset:7% 6%;
+  border:1px solid rgba(189,149,83,.7);
+  color:#e6c77e;
+  font-size:19px;
+  text-shadow:0 1px 8px #1b0e0a;
+}
+.open-copy {
+  bottom:6.5%;
+  text-shadow:0 2px 16px rgba(22,13,9,.75);
+}
+.opening-monogram {
+  width:76px;
+  height:76px;
+  margin:0 auto 16px;
+  border:1px solid #efd28d;
+  outline:1px solid rgba(239,210,141,.48);
+  outline-offset:5px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:1px;
+  color:#f9e8bd;
+  background:radial-gradient(circle at 35% 25%,rgba(255,239,197,.2),rgba(75,38,29,.55));
+  box-shadow:0 0 24px rgba(239,210,141,.28),inset 0 0 14px rgba(239,210,141,.12);
+}
+.opening-monogram span {
+  font:500 31px/1 'Playfair Display',Georgia,serif;
+  text-shadow:0 1px 8px rgba(255,225,158,.35);
+}
+.opening-monogram i {
+  margin:0 -1px;
+  color:#d7b36b;
+  font:italic 13px 'Great Vibes',cursive;
+}
+.open-copy .open-names {
+  font:400 clamp(43px,10vw,65px)/1.05 'Great Vibes',cursive;
+  color:#f8e3b4;
+  margin:12px 0 10px;
+  text-shadow:0 2px 12px rgba(24,10,7,.65),0 0 20px rgba(255,218,145,.22);
+}
+.enter {
+  margin-top:18px;
+  padding:14px 31px;
+  border:1px solid #f4dfa9;
+  background:linear-gradient(135deg,#70442c 0%,#e6c477 48%,#9d713d 100%);
+  color:#321b17;
+  font:600 10px 'Cinzel',Georgia,serif;
+  letter-spacing:.2em;
+  box-shadow:0 0 0 4px rgba(218,183,111,.13),0 7px 22px rgba(15,8,5,.3),inset 0 1px 0 rgba(255,255,255,.45);
+}
+.enter:hover { transform:translateY(-2px); filter:brightness(1.06); }
+@media(max-height:700px) {
+  .doorway { inset:18% 16% 0; }
+  .open-copy { bottom:4%; }
+  .opening-monogram { width:58px;height:58px;margin-bottom:10px; }
+  .opening-monogram span { font-size:25px; }
+  .open-copy .open-names { font-size:42px;margin:7px 0; }
+  .enter { margin-top:10px;padding:11px 25px; }
+}
+
+
+/* Alternate palace entrance: supplied palace visual + cinematic door reveal */
+.opening {
+  min-height:100svh;
+  height:100svh;
+  background:#261613 center center / cover no-repeat;
+  isolation:isolate;
+}
+.opening:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  border:0;
+  border-radius:0;
+  background:linear-gradient(180deg,rgba(25,12,9,.10) 0%,rgba(25,12,9,.06) 38%,rgba(24,10,8,.68) 100%);
+  box-shadow:none;
+  z-index:0;
+  pointer-events:none;
+}
+.opening:after {
+  content:"";
+  position:absolute;
+  inset:12px;
+  border:1px solid rgba(236,205,139,.5);
+  border-radius:3px;
+  pointer-events:none;
+  z-index:1;
+}
+.opening .arch { display:none; }
+.opening .doorway {
+  inset:0;
+  border:0;
+  perspective:1400px;
+  z-index:2;
+  pointer-events:none;
+  background:linear-gradient(90deg,rgba(29,13,9,.16),transparent 50%,rgba(29,13,9,.16));
+}
+.opening .door {
+  background:linear-gradient(90deg,rgba(25,10,7,.58),rgba(77,35,22,.30) 50%,rgba(25,10,7,.58));
+  border:0;
+  box-shadow:inset 0 0 0 1px rgba(235,201,132,.22);
+  transition:transform 2.7s cubic-bezier(.72,.02,.2,1),opacity 2.7s ease;
+}
+.opening .door:before,.opening .door:after { display:none; }
+.opening.opened .left { transform:translateX(-105%) rotateY(-18deg); opacity:.08; }
+.opening.opened .right { transform:translateX(105%) rotateY(18deg); opacity:.08; }
+.opening .open-copy {
+  bottom:6%;
+  z-index:5;
+  padding:22px 16px 18px;
+  background:linear-gradient(180deg,transparent,rgba(28,12,9,.35));
+  text-shadow:0 2px 14px rgba(16,7,5,.9);
+}
+.opening .opening-monogram {
+  width:68px;height:68px;
+  margin:0 auto 13px;
+  border:1px solid #f1d99d;
+  outline:1px solid rgba(241,217,157,.45);
+  outline-offset:5px;
+  background:rgba(47,23,17,.55);
+  box-shadow:0 0 25px rgba(239,210,141,.35),inset 0 0 15px rgba(255,230,174,.15);
+}
+.opening .open-names {
+  font:400 clamp(46px,11vw,70px)/1.02 'Great Vibes',cursive;
+  color:#fff0c9;
+  margin:9px 0;
+  text-shadow:0 3px 18px rgba(0,0,0,.8),0 0 20px rgba(239,210,141,.25);
+}
+.opening .open-copy .eyebrow { color:#f7dfab; }
+.opening .enter {
+  margin-top:17px;
+  padding:14px 32px;
+  border:1px solid #f8e6b7;
+  border-radius:30px;
+  background:linear-gradient(135deg,#6c3826,#e7c77c 50%,#9a6937);
+  color:#321b14;
+  font:600 10px 'Cinzel',Georgia,serif;
+  letter-spacing:.22em;
+  box-shadow:0 0 0 4px rgba(231,199,124,.16),0 8px 28px rgba(0,0,0,.35),0 0 24px rgba(231,199,124,.38);
+}
+.opening .enter:hover { transform:translateY(-2px); filter:brightness(1.08); }
+@media(max-height:700px) {
+  .opening .open-copy { bottom:2%; }
+  .opening .opening-monogram { width:54px;height:54px;margin-bottom:8px; }
+  .opening .open-names { font-size:42px; }
+  .opening .enter { margin-top:9px;padding:11px 25px; }
+}
+
+
+/* MP4 palace scene fills the opening screen behind the entrance treatment */
+.opening { position:relative; overflow:hidden; background-color:#261613; }
+.opening .palace-opening-video {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+  z-index:0;
+  pointer-events:none;
+}
+.opening .opening-monogram,
+.opening .open-copy,
+.opening .doorway,
+.opening .arch { z-index:3; }
+.opening:before { z-index:1; }
+.opening:after { z-index:4; }
+
+
+/* The MP4 supplies the palace-door movement; remove the separate CSS door animation. */
+.opening .doorway,
+.opening .arch { display:none !important; }
+.opening.video-started .open-copy {
+  opacity:0;
+  transition:opacity .35s ease;
+  pointer-events:none;
+}
+.opening.video-started:after { opacity:0; transition:opacity .35s ease; }
+
+
+/* Keep the palace MP4 visible as the opening background while paused. */
+.opening { position:relative; overflow:hidden; background:#261613; }
+.opening .palace-opening-video {
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+  opacity:1;
+  visibility:visible;
+  z-index:0;
+  pointer-events:none;
+}
+.opening:before { z-index:1; }
+.opening .open-copy { z-index:5; }
+.opening:after { z-index:4; }
+.opening .doorway, .opening .arch { display:none !important; }
+
+</style><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet"></head><body>
+<section class="opening" id="opening">
+<video class="palace-opening-video" muted playsinline preload="auto" poster="" aria-hidden="true">
+  <source src="palace-opening.mp4" type="video/mp4">
+</video>
+<div class="arch"></div><div class="doorway"><div class="door left"></div><div class="door right"></div></div><div class="open-copy"><div class="opening-monogram" aria-label="K S monogram"><span>K</span><i>&amp;</i><span>S</span></div><div class="eyebrow">A ROYAL CELEBRATION OF LOVE</div><div class="open-names">Kajal &amp; Satyam</div><button class="btn enter" id="enter">✧ &nbsp; TAP TO ENTER &nbsp; ✧</button><div class="eyebrow" style="margin-top:14px">PLEASE JOIN US FOR OUR WEDDING</div></div></section>
+<button class="music" id="music" aria-label="Mute or unmute music">♫</button><audio id="weddingAudio" src="wedding-audio.mp3" preload="auto" loop></audio>
+<main class="site" id="site"><div id="wedding-content">
+<section class="hero"><div class="eyebrow">WITH THE BLESSINGS OF OUR FAMILIES</div><div class="ornament">❧ ❀ ❧</div><div class="names">Kajal</div><div style="font-size:23px;color:#b38a4a;margin:5px">&amp;</div><div class="names">Satyam</div><div class="goldline"></div><p class="sub">REQUEST THE HONOUR OF YOUR PRESENCE<br>AS WE BEGIN OUR FOREVER</p></section>
+<section class="section scratch-area reveal"><div class="eyebrow">A LITTLE REVEAL</div><h2>Save the Date</h2><p class="sub">Gently scratch the golden card to reveal our special day</p><div class="scratch-wrap"><div class="scratch-under"><div><small>OUR WEDDING DAY</small>11 · 12 · 2026</div></div><canvas id="scratch" width="680" height="310" aria-label="Scratch to reveal wedding date"></canvas></div><p class="sub">Use your finger or mouse to uncover the date ✨</p></section>
+<section class="section reveal"><div class="eyebrow">THE BIG DAY IS APPROACHING</div><h2>Counting Every Moment</h2><div class="ornament">✧ ❧ ✧</div><div class="timer" id="timer"><div class="timebox"><strong id="days">00</strong><span>DAYS</span></div><div class="timebox"><strong id="hours">00</strong><span>HOURS</span></div><div class="timebox"><strong id="mins">00</strong><span>MINUTES</span></div><div class="timebox"><strong id="secs">00</strong><span>SECONDS</span></div></div><p class="sub">UNTIL WE SAY “I DO”</p></section>
+<section class="section scratch-area reveal"><div class="eyebrow">THE WEDDING FESTIVITIES</div><h2>Our Celebrations</h2><div class="goldline"></div><p class="sub">Six beautiful moments. One unforgettable celebration.</p><div class="timeline refined-timeline">
+<article class="event"><div class="event-time"><strong>11:00 AM</strong><span>06 DEC 2026</span></div><div class="event-detail"><h3>Paath</h3><p>At Our Residence</p></div></article>
+<article class="event"><div class="event-time"><strong>4:00 PM</strong><span>08 DEC 2026</span></div><div class="event-detail"><h3>Kanhan ji ki chaunki</h3><p>At Our Residence</p></div></article>
+<article class="event"><div class="event-time"><strong>8:00 PM</strong><span>09 DEC 2026</span></div><div class="event-detail"><h3>Ring Ceremony</h3><p>Celebration Plaza</p></div></article>
+<article class="event"><div class="event-time"><strong>8:00 PM</strong><span>10 DEC 2026</span></div><div class="event-detail"><h3>Sangeet &amp; Mehendi</h3><p>At Our Residence</p></div></article>
+<article class="event"><div class="event-time"><strong>12:00 PM</strong><span>11 DEC 2026</span></div><div class="event-detail"><h3>Haldi</h3><p>At Our Residence</p></div></article>
+<article class="event"><div class="event-time"><strong>8:30 PM</strong><span>11 DEC 2026</span></div><div class="event-detail"><h3>Wedding</h3><p>Marvel Resort, Phagwara</p></div></article>
+</div></section>
+<section class="section reveal"><div class="eyebrow">CELEBRATE WITH US</div><h2>Find Your Way</h2><div class="venue-grid"><div class="venue-card"><div style="font-size:25px;color:#e8c77e">♕</div><div class="eyebrow" style="color:#e8c77e">RING CEREMONY</div><h3>Celebration Plaza</h3><p>9 December 2026 · 8:00 PM</p><a class="btn" href="https://maps.app.goo.gl/YiE7V4bJMQNCCGUXA" target="_blank" rel="noopener">GET DIRECTIONS ↗</a></div><div class="venue-card"><div style="font-size:25px;color:#e8c77e">❧</div><div class="eyebrow" style="color:#e8c77e">WEDDING VENUE</div><h3>Marvel Resort</h3><p>11 December 2026 · 8:00 PM<br>Phagwara</p><a class="btn" href="https://maps.app.goo.gl/Rf6YJvxvhePvRKrU6" target="_blank" rel="noopener">GET DIRECTIONS ↗</a></div></div><p class="sub">All other celebrations will take place at our residence.</p></section>
+
+<section class="section reveal rsvp-section" id="rsvp">
+  <div class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</div>
+  <h2>RSVP</h2>
+  <div class="goldline"></div>
+  <div class="rsvp-card">
+    <div class="rsvp-flourish">❧ ✧ ❧</div>
+    <h3>Kapoor's Family</h3>
+    <p class="rsvp-note">For any assistance, please contact:</p>
+    <div class="rsvp-contacts">
+      <a href="tel:+919872680704"><span>(M)</span> 98726-80704</a>
+      <a href="tel:+918146914869"><span>(M)</span> 81469-14869</a>
+    </div>
+  </div>
+</section>
+<footer class="footer"><div style="color:#e5c57d;font-size:25px">❧ ✧ ❧</div><div style="font-size:28px;margin:12px">Kajal &amp; Satyam</div><div class="eyebrow" style="color:#e4c783">TWO HEARTS · ONE FOREVER</div></footer></div></main>
+<div class="flower-layer" id="flowers"></div>
+<script>
+const opening=document.getElementById('opening'),site=document.getElementById('site'),audio=document.getElementById('weddingAudio'),music=document.getElementById('music');
+document.getElementById('enter').addEventListener('click',async()=>{
+  const video=opening.querySelector('.palace-opening-video');
+  const enterButton=document.getElementById('enter');
+  enterButton.disabled=true;
+  opening.classList.add('video-started');
+  try { await audio.play(); music.classList.add('on'); music.textContent='♫'; } catch(e) {}
+  try {
+    video.currentTime=0;
+    await video.play();
+  } catch(e) {
+    // If playback is blocked, retain the visible paused palace background and continue after 3 seconds.
+  }
+  setTimeout(()=>{
+    opening.classList.add('hide');
+    site.classList.add('show');
+    setTimeout(()=>opening.remove(),1400);
+  },3000);
+});
+
+music.addEventListener('click',()=>{if(audio.paused){audio.play().then(()=>music.textContent='♫').catch(()=>{});}else{audio.pause();music.textContent='♪'}});
+const target=new Date('2026-12-11T20:00:00+05:30').getTime();function tick(){let d=target-Date.now();if(d<=0){document.getElementById('timer').innerHTML='The celebration has begun! ✨';return}let v=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(v[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
+const canvas=document.getElementById('scratch'),ctx=canvas.getContext('2d');let down=false,revealed=false;
+let g=ctx.createLinearGradient(0,0,680,310);g.addColorStop(0,'#8c632f');g.addColorStop(.48,'#ead092');g.addColorStop(1,'#a47a3b');ctx.fillStyle=g;ctx.fillRect(0,0,680,310);ctx.strokeStyle='#fff0c7';ctx.lineWidth=4;ctx.strokeRect(12,12,656,286);ctx.fillStyle='#fff0c7';ctx.textAlign='center';ctx.font='26px Georgia';ctx.fillText('✧  SCRATCH TO REVEAL  ✧',340,145);ctx.font='18px Georgia';ctx.fillText('Kajal & Satyam',340,184);
+function coords(e){let r=canvas.getBoundingClientRect();return{x:(e.clientX-r.left)*canvas.width/r.width,y:(e.clientY-r.top)*canvas.height/r.height}}
+function scratch(e){let p=coords(e);ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(p.x,p.y,34,0,Math.PI*2);ctx.fill();checkReveal()}
+function checkReveal(){if(revealed)return;let data=ctx.getImageData(0,0,canvas.width,canvas.height).data,clear=0,total=0;for(let i=3;i<data.length;i+=32){total++;if(data[i]<80)clear++}if(clear/total>.38){revealed=true;ctx.clearRect(0,0,canvas.width,canvas.height);flowerShower()}}
+canvas.addEventListener('pointerdown',e=>{down=true;canvas.setPointerCapture(e.pointerId);scratch(e)});canvas.addEventListener('pointermove',e=>{if(down)scratch(e)});['pointerup','pointercancel'].forEach(n=>canvas.addEventListener(n,()=>down=false));
+function flowerShower(){const layer=document.getElementById('flowers'),symbols=['🌸','🌹','🌼','✿','❀','✨'];for(let i=0;i<95;i++){let el=document.createElement('span');el.className='petal';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.setProperty('--x',Math.random()*100+'%');el.style.setProperty('--dur',(3+Math.random()*4)+'s');el.style.setProperty('--size',(13+Math.random()*19)+'px');el.style.setProperty('--drift',(Math.random()*180-90)+'px');el.style.setProperty('--spin',(Math.random()*900-450)+'deg');el.style.animationDelay=(Math.random()*1.8)+'s';layer.appendChild(el);setTimeout(()=>el.remove(),8500)}}
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script></body></html>
